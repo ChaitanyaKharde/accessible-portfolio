@@ -11,7 +11,7 @@ conio stu stu
 conio         
 conio
 conio
-conio   
+conio 
 coniooooo cpp cpp cur.execute(f"CREATE TABLE IF NOT EXISTS " + table_name + " (" +
             """ "lot_id"	TEXT NOT NULL,
                 "lane_id"	TEXT NOT NULL,
